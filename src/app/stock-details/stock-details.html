@@ -1,0 +1,20 @@
+<div *ngIf="stock" class="detail-card">
+    <h2>📊 Stock Details</h2>
+
+    <div class="row">
+        <span>Name</span>
+        <strong>{{ stock.name }}</strong>
+    </div>
+
+    <div class="row">
+        <span>Code</span>
+        <strong>{{ stock.code }}</strong>
+    </div>
+
+    <div class="row">
+        <span>Price</span>
+        <strong [ngClass]="stock.price > stock.previousPrice ? 'up' : 'down'">
+            $ {{ stock.price }}
+        </strong>
+    </div>
+</div>

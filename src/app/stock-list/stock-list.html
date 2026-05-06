@@ -1,0 +1,38 @@
+<h2>Stock List</h2>
+
+<div class="search-box">
+    <input type="text" [(ngModel)]="keyword" placeholder="Search..." />
+    <button class="btn-primary" (click)="search()">Search</button>
+    <button class="btn-secondary" (click)="loadStocks()">Reset</button>
+</div>
+
+<hr>
+
+<div class="stock-grid">
+    <app-stock-item *ngFor="let s of stocks" [stock]="s" (delete)="deleteStock($event)" (update)="openEdit($event)"
+        (view)="openDetail($event)">
+    </app-stock-item>
+</div>
+
+<app-create-stock (reload)="loadStocks()"></app-create-stock>
+
+<!-- DETAIL -->
+<div *ngIf="selectedStock" class="dialog">
+    <div>
+        <h3>Stock Detail</h3>
+        <p>{{ selectedStock | json }}</p>
+        <button (click)="selectedStock = null">Close</button>
+    </div>
+</div>
+
+<!-- EDIT -->
+<div *ngIf="editingStock" class="dialog">
+    <div>
+        <h3>Edit Stock</h3>
+        <input [(ngModel)]="editingStock.name" />
+        <input [(ngModel)]="editingStock.price" />
+
+        <button class="btn-primary" (click)="saveEdit()">Save</button>
+        <button class="btn-secondary" (click)="editingStock = null">Cancel</button>
+    </div>
+</div>

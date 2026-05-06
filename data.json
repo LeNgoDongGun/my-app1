@@ -1,0 +1,57 @@
+{
+  "stocks": [
+    {
+      "name": "Manchester United",
+      "code": "789",
+      "price": 123,
+      "previousPrice": 0,
+      "exchange": "NASDAQ",
+      "favorite": false,
+      "image": "https://th.bing.com/th/id/OIP.jVHKLNY_SqaTEFXSejsVVAHaHg?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "id": "SLvALGIzyxo"
+    },
+    {
+      "name": "Bacarlona",
+      "code": "123",
+      "price": 10000000,
+      "previousPrice": 0,
+      "exchange": "NYSE",
+      "favorite": false,
+      "image": "https://th.bing.com/th/id/OIP.Gz86EH8dyzDG_sbSpJ4lggHaHg?w=172&h=180&c=7&r=0&o=5&dpr=1.2&pid=1.7",
+      "id": "FsxNf_ceWuc"
+    },
+    {
+      "name": "Real Madrid",
+      "code": "456",
+      "price": 999999,
+      "previousPrice": 0,
+      "exchange": "HNX",
+      "favorite": false,
+      "image": "https://th.bing.com/th/id/OIP.XruTozkYrMQWp2Q3-lSV2AHaEK?w=292&h=180&c=7&r=0&o=5&dpr=1.2&pid=1.7",
+      "id": "zMtRuUGlJqw"
+    },
+    {
+      "name": "ManChester City",
+      "code": "999",
+      "price": 55555,
+      "previousPrice": 0,
+      "exchange": "NASDAQ",
+      "favorite": false,
+      "image": "https://th.bing.com/th/id/OIP.HFsJ1xjb-FXQRDyRlwIxOwHaEK?w=272&h=180&c=7&r=0&o=5&dpr=1.2&pid=1.7",
+      "id": "WLUPqvxF3xg"
+    }
+  ],
+  "users": [
+    {
+      "username": "hehe",
+      "password": "123",
+      "id": "UwG4Rtkip-I"
+    },
+    {
+      "username": "hihi",
+      "password": "111",
+      "id": "3geaytEu6lw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

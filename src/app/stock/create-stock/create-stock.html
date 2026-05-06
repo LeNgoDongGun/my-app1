@@ -1,0 +1,27 @@
+<form #stockForm="ngForm">
+    <h2>Create Stock</h2>
+
+    <input type="text" name="name" placeholder="Stock Name" required [(ngModel)]="stock.name" #name="ngModel"
+        [ngClass]="{'green': name.valid,'red': name.invalid && name.touched}" />
+
+    <input type="text" name="code" placeholder="Stock Code" [(ngModel)]="stock.code" #code="ngModel"
+        [ngClass]="{'green': code.pristine,'red': code.dirty}" />
+
+    <input type="number" name="price" placeholder="Price" [(ngModel)]="stock.price" #price="ngModel"
+        [ngClass]="{'green': price.untouched,'red': price.touched}" />
+
+    <select name="exchange" [(ngModel)]="stock.exchange">
+        <option *ngFor="let ex of exchanges" [value]="ex">{{ ex }}</option>
+    </select>
+
+    <input type="text" name="image" placeholder="Image URL" [(ngModel)]="stock.image" />
+
+    <label>
+        <input type="checkbox" name="confirm" [(ngModel)]="isConfirmed" />
+        Confirm information
+    </label>
+
+    <button class="btn-primary" type="button" (click)="createStock()" [disabled]="stockForm.invalid || !isConfirmed">
+        Create
+    </button>
+</form>

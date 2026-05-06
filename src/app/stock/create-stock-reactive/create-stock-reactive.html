@@ -1,0 +1,24 @@
+<form [formGroup]="stockForm" (ngSubmit)="submitForm()">
+
+    <h1>Create Stock</h1>
+
+    <h3>The following element changes from green to red when it is invalid</h3>
+    <input type="text" placeholder="Stock Name" formControlName="name" />
+
+    <h3>The following element changes from green to red when it has been modified</h3>
+    <input type="text" placeholder="Stock Code" formControlName="code" />
+
+    <h3>The following element changes from green to red when it is visited by the user</h3>
+    <input type="number" placeholder="Stock Price" formControlName="price" />
+
+    <br><br>
+
+    <button type="submit" [disabled]="stockForm.invalid">
+        Create
+    </button>
+
+    <hr>
+
+    <h3>Form value: {{ stockForm.value | json }}</h3>
+
+</form>

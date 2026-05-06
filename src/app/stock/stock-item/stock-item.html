@@ -1,0 +1,18 @@
+<div class="stock-box">
+  <img [src]="stock?.image" (error)="stock.image='assets/default.png'" class="stock-img" />
+  <h2>{{ stock?.name }} - ({{ stock?.code }} - {{ stock?.exchange }})</h2>
+
+  <p [ngClass]="stock.price > stock.previousPrice ? 'up' : 'down'">
+    $ {{ stock?.price }}
+  </p>
+
+  <button class="btn-secondary" (click)="toggleFavorite()">
+    {{ stock?.favorite ? 'Favorited' : 'Add to Favorite' }}
+  </button>
+
+  <button class="btn-danger" (click)="onDelete()">Delete</button>
+
+  <button class="btn-warning" (click)="onEdit()">Update</button>
+
+  <button class="btn-info" (click)="onView()">Detail</button>
+</div>
